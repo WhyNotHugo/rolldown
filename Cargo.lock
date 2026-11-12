@@ -2630,7 +2630,6 @@ dependencies = [
  "futures",
  "indexmap",
  "itertools",
- "mimalloc-safe",
  "napi",
  "napi-build",
  "napi-derive",
